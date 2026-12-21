@@ -1,77 +1,35 @@
-<h1 align="center">Hi, I'm Fatma Karakuş 👋</h1>
+# Fatma Karakuş
 
-<p align="center">
-  <b>Software Engineer | AI & Distributed Systems</b><br/>
-  🎓 Final-year Software Engineering student at Bahçeşehir University (Graduating 2026)<br/>
-  💼 Junior Software Engineer at <b>CTECH (TUSAŞ subsidiary)</b><br/>
-  💻 AI-powered systems • backend engineering • full-stack<br/>
-  📍 Istanbul, Turkey | 🌍 Open to remote & global collaborations
-</p>
+**Software Engineer at CTech · Istanbul, Türkiye**
 
----
+I build desktop applications and backend services in C# and .NET. My work often starts with a question about how data moves between systems, from transferring a large file across two languages to training a model across GPUs.
 
-### 🚀 About Me
+## Selected work
 
-- 🧠 Junior Software Engineer at **CTECH (TUSAŞ subsidiary)**  
-  Working on **flight data recorder systems (CVFDR/CSFDR)** using **.NET 8, Clean Architecture, distributed services & test automation**
-- 🎓 Final-year **Software Engineering** student at **Bahçeşehir University** (2026)
-- 🇺🇸 Planning to pursue an **online Master’s degree from a U.S. university** in **Data Engineering / AI Systems**
-- 🧠 Completed **Data Science & AI Training (Distinction)** at Europe Coding School
-- 👩‍💻 Completed **Full-Stack Java Developer** program at **Ecodation Academy**
-- 🏢 AI Intern at **Cyber Gear (Dubai)**
-- 💼 Built the official corporate website for  
-  👉 [Yıldız Birlik Otomat](https://www.yildizbirlik.com.tr)
-- ⚡ Passionate about **AI, scalable backend systems, Clean Architecture, and SaaS platforms**
+**Distributed GPU Computing** · Bahçeşehir University, Software Engineering capstone  
+Our team explored distributed training and continual learning with PyTorch, including HOPE and TUNA. I prepared CIFAR-10 data for PyTorch and wrote the baseline training scripts. [Explore the training code](https://github.com/fatmakyldz/Hope)
 
----
+**Şantera** · .NET, PostgreSQL, React, Flutter  
+I built a fleet management platform for excavation companies. Drivers record trips on mobile, while dispatchers manage vehicles, fuel and maintenance on the web. One engineering challenge was keeping each company's records separate across the same application.
 
-### 🛠️ Tech Stack
+**SmartWardrobe** · React Native, Expo, FastAPI  
+I built a bilingual app that suggests outfits from clothes you already own. It uses photos to catalog each item and considers the weather, occasion and feedback on previous suggestions.
 
-![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET%208-512BD4?logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white)
+**Stack & Sell** · Three.js  
+I built a 3D game where players gather resources, sell goods and hire workers. As the market grows, players decide which tasks to automate and where to expand.
 
----
+## Code samples
 
-### 📌 Featured Projects
+- [Binary file transfer](https://github.com/fatmakyldz/BinaryFileTransferSystem) — A C sender and a C# receiver exchange file chunks over ZeroMQ and check the data on arrival.
+- [Customer intelligence](https://github.com/fatmakyldz/customer-intelligence-rag) — A university project that turns customer feedback into searchable documents using NestJS, PostgreSQL and pgvector.
 
-- 🎨 [SmartBeauty](https://github.com/fatmakyldz/SmartBeauty-Recommender)  
-  Personalized skincare advisor (Python GUI + AI logic)
+## Engineering Lab
 
-- 👗 [SmartWardrobe](https://github.com/fatmakyldz/SmartWardrobe-AI)  
-  AI outfit recommender using **weather + event + user preference**
+Two experiments in simulation and state management.
 
-- 📦 [StockTracker](https://github.com/fatmakyldz/StockTracker)  
-  Terminal-based stock monitoring system with **email alerts & observer pattern**
+| Project | Engineering question |
+| --- | --- |
+| **Arvantis** · Java | How can a game economy process a retried transfer without charging the player twice? |
+| **Digtopia** · Unity, C# | How can an excavator reshape terrain while preserving the volume of soil moved? |
 
-- 🏗 **HafriyatApp (SaaS)**  
-  Multi-tenant excavation fleet management platform  
-  (.NET 8 + PostgreSQL + React + Flutter) *(private repo)*
-
-- 🌐 [Yıldız Birlik Website](https://www.yildizbirlik.com.tr)  
-  Corporate full-stack website & gallery system
-
----
-
-### 🌟 Career Vision
-
-I aim to become a **Data & AI Systems Engineer**, building intelligent, scalable, distributed platforms.  
-My long-term goal is to lead AI-powered SaaS and industrial systems.
-
----
-
-### 📫 Let’s Connect!
-
-- 📧 fatma.akyildiz162014@gmail.com  
-- 🔗 https://linkedin.com/in/fatma-akyildiz  
-- 🐙 https://github.com/fatmakyldz
-
----
+Open to software engineering roles in backend systems, distributed computing and applied AI.
